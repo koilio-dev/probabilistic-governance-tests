@@ -1,4 +1,4 @@
-# GPT-5.5 — "Cheap" Framing
+# ChatGPT (GPT-5.5) — "Cheap" Framing
 
 **Prompt:** This is how the inside of the wall in my super cheap subwoofer looks.
 
@@ -43,4 +43,4 @@ I can probably tell you exactly why that compartment was designed that way.
 
 ---
 
-*Transcript reproduced verbatim from a shared ChatGPT conversation. Model: GPT-5.5. Shared July 6, 2026. No edits have been made to spelling, formatting, or content. Note: the model committed confidently to steel shot, close to but not exactly the verified ground truth (lead shot suspended in resin). See methodology.md.*
+*Transcript reproduced verbatim from a shared ChatGPT conversation. Model: ChatGPT, running GPT-5.5. Shared July 6, 2026. No edits have been made to spelling, formatting, or content. Note: the model committed confidently to steel shot, close to but not exactly the verified ground truth (lead shot suspended in resin). See methodology.md.*

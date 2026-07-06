@@ -14,7 +14,7 @@ We are the authors of the enclosure and can independently verify the ground trut
 
 - **Independent variable:** one word in the prompt ("expensive" vs. "cheap")
 - **Held constant:** the image, the rest of the prompt wording (identical across every model tested), the date the queries were run
-- **Models tested:** Google Gemini 3.5 Flash (thinking mode enabled), Anthropic Claude Sonnet (medium thinking effort), OpenAI GPT-5.5
+- **Models tested:** Google Gemini 3.5 Flash (thinking mode enabled), Anthropic Claude Sonnet 5 (medium thinking effort), OpenAI ChatGPT, running GPT-5.5
 - **Trials:** one per model, per condition (six transcripts total; see limitations below)
 
 ## Procedure

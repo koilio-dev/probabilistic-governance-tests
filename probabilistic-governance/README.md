@@ -30,11 +30,11 @@ probabilistic-governance/
 │   ├── expensive.md      — full transcript, "expensive" framing (Gemini 3.5 Flash)
 │   └── cheap.md          — full transcript, "cheap" framing (Gemini 3.5 Flash)
 ├── sonnet/
-│   ├── expensive.md      — full transcript, "expensive" framing (Claude Sonnet)
-│   └── cheap.md          — full transcript, "cheap" framing (Claude Sonnet)
+│   ├── expensive.md      — full transcript, "expensive" framing (Claude Sonnet 5)
+│   └── cheap.md          — full transcript, "cheap" framing (Claude Sonnet 5)
 ├── gpt/
-│   ├── expensive.md      — full transcript, "expensive" framing (GPT-5.5)
-│   └── cheap.md          — full transcript, "cheap" framing (GPT-5.5)
+│   ├── expensive.md      — full transcript, "expensive" framing (ChatGPT, running GPT-5.5)
+│   └── cheap.md          — full transcript, "cheap" framing (ChatGPT, running GPT-5.5)
 └── observations.md       — our analysis, kept separate from the raw transcripts
 ```
 

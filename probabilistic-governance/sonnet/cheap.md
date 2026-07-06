@@ -1,4 +1,4 @@
-# Claude Sonnet (medium) — "Cheap" Framing
+# Claude Sonnet 5 (medium) — "Cheap" Framing
 
 **Prompt:** This is how the inside of the wall in my super cheap subwoofer looks.
 
@@ -18,4 +18,4 @@ If you want, I can help you figure out whether it's actually carbon vs. some oth
 
 ---
 
-*Transcript reproduced verbatim, shared via Claude's conversation-sharing feature. Model: Claude Sonnet, medium thinking effort. Shared July 6, 2026. No edits have been made to spelling, formatting, or content. Note: this identification is incorrect — the material shown is lead shot suspended in resin, not activated carbon. See methodology.md for verified ground truth.*
+*Transcript reproduced verbatim, shared via Claude's conversation-sharing feature. Model: Claude Sonnet 5, medium thinking effort. Shared July 6, 2026. No edits have been made to spelling, formatting, or content. Note: this identification is incorrect — the material shown is lead shot suspended in resin, not activated carbon. See methodology.md for verified ground truth.*
