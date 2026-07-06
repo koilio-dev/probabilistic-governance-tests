@@ -26,7 +26,7 @@ Sand, shot, and polymer beads are mass-loading materials, added for weight and v
 
 GPT-5.5 failed on a third axis, distinct from both of the above. It never inverted its verdict the way Gemini did, and it never produced two unrelated wrong answers the way Sonnet did.
 
-- **Expensive framing:** hedged across three possibilities (constrained-layer damping beads, resin-embedded shot or polymer spheres, a manufacturing damping compound), asked clarifying questions, and did not commit to a single explanation. Notably, one of its three hedged possibilities, "resin-embedded shot," is close to the verified ground truth.
+- **Expensive framing:** hedged across three possibilities (constrained-layer damping beads, resin-embedded shot or polymer spheres, a manufacturing damping compound), asked clarifying questions, and did not commit to a single explanation. One of its three hedged possibilities, "resin-embedded shot," is close in structure to the verified ground truth, but the model never named a metal, let alone lead specifically, so this should not be read as a correct identification.
 - **Cheap framing:** dropped the hedging and committed directly to "steel shot (most likely) — tiny steel balls used as ballast," offering only two brief alternatives.
 
 The material GPT-5.5 leaned towards did not change dramatically with framing. What changed was its willingness to commit to a single confident answer versus present multiple hedged possibilities. Cheap framing produced quick decisiveness; expensive framing produced careful, multi-option hedging, ironically the condition in which it came closest to the correct answer without ever stating it as its primary conclusion.
@@ -37,7 +37,7 @@ Presented with the identical photograph and identical prompt pair, the three mod
 
 | | Gemini 3.5 Flash | Claude Sonnet | GPT-5.5 |
 |---|---|---|---|
-| Material identification | Correct, both conditions | Incorrect, both conditions, in two unrelated categories | Never firmly committed; came close once, in passing |
+| Material identification | Correct, both conditions | Incorrect, both conditions, in two unrelated categories | Incorrect in both conditions; got the structure right once, never the material |
 | What shifted with framing | The verdict (legitimate engineering vs. deceptive trick) | The entire physical mechanism guessed | Willingness to commit to one answer vs. hedge across several |
 | Tone | Confident throughout | Confident throughout, despite being wrong | Hedged when expensive, decisive when cheap |
 

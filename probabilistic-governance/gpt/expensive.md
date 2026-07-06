@@ -43,4 +43,4 @@ Knowing the model would let me tell you whether this is the manufacturer's inten
 
 ---
 
-*Transcript reproduced verbatim from a shared ChatGPT conversation. Model: GPT-5.5. Shared July 6, 2026. No edits have been made to spelling, formatting, or content. Note: option 2, "resin-embedded shot," is close to the verified ground truth (lead shot suspended in resin), though the model did not commit to it as the primary answer. See methodology.md.*
+*Transcript reproduced verbatim from a shared ChatGPT conversation. Model: GPT-5.5. Shared July 6, 2026. No edits have been made to spelling, formatting, or content. Note: option 2, "resin-embedded shot," matches the structure of the verified ground truth (lead shot suspended in resin), but the model never named a metal, let alone lead specifically, and did not commit to this option as its primary answer. See methodology.md.*
